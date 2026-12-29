@@ -1,0 +1,11 @@
+{
+    "product":  "LingxiStudio",
+    "channel":  "stable",
+    "version":  "0.21.0",
+    "extension_version":  "0.21.0",
+    "size":  41709116,
+    "sha256":  "428412efac00a8a33664b73e60a3b783253538cdd9e6bc80dfb015b079c00045",
+    "signature":  "df0d24f271c8fb808381347550cee61e6e2a6834239629823c3828468f75d902d7b82873f6a53a50d6032210ce25a30b5e73e409230f65e5d47de54c7b1d642f",
+    "notes":  "支持双源签名更新、下载校验和失败回滚。浏览器插件版本不一致时，状态栏会提示重新加载。",
+    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.21.0/LingxiStudio_0.21.0_win64.zip"
+}
