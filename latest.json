@@ -1,11 +1,11 @@
 {
     "product":  "LingxiStudio",
     "channel":  "stable",
-    "version":  "0.30.0",
-    "extension_version":  "0.30.0",
-    "size":  41775048,
-    "sha256":  "61e44643e5115035f42178c0d4057288776c259d27cde16d183cff806f09ab8b",
-    "signature":  "7c1f7a10ac5f84276d6019ca0b888c803646ed000e834538c7718bc7c30f9435459c4e641a9250d6cf82c4f9500eb8b8b631a8a9d56e7aa06a3469a88d596275",
-    "notes":  "新增可跳过的新手引导、可随时唤出的 AI 一键接入提示词、五项环境体检、历史记录复用、参考图放大预览和只读工具 list_drafts。插件支持一键更新和空闲自动同步。从旧版升级请手动刷新一次插件和创作页，并重新连接 MCP。",
-    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.30.0/LingxiStudio_0.30.0_win64.zip"
+    "version":  "0.31.0",
+    "extension_version":  "0.31.0",
+    "size":  41775884,
+    "sha256":  "92a3d5f95a406a9d1d0d6c9f1a045aa3b385b59e5fba1eb4e33da784d991d343",
+    "signature":  "e85df36a0c0887828a5f774f1ddbc9d838014853f04856736c2b1a98ebc3c0be0a35634a5f1a7f49d8c017760481b1e20b2db7bfa81b5534410fbf4f9a93c49c",
+    "notes":  "将软件更新整合进顶栏「设置」面板，新增「启动时自动检查更新」开关（可随时关闭或重新开启），保留版本号快捷入口与新版本亮点提醒。",
+    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.31.0/LingxiStudio_0.31.0_win64.zip"
 }
