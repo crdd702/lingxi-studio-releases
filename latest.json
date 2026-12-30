@@ -1,11 +1,11 @@
 {
     "product":  "LingxiStudio",
     "channel":  "stable",
-    "version":  "0.40.0",
-    "extension_version":  "0.40.0",
-    "size":  41834459,
-    "sha256":  "a4d0dde614276e20da927e4b1e1a210f9a4427dbc5e3656ef9cff258dff5e21d",
-    "signature":  "27d9ea943c735f028dd9578bfbde2a9b77afc6fd3fd2d6d586969501f9a2711874d82501927830204ad813e5173ec21276e62ae0d8cd7ad18fc2e34a736a3915",
-    "notes":  "全面适配新版统一「AI 创作中心（AiCreate）」：图片创作常驻画布与视频创作全打通，单标签页自动无弹窗跨类型切换并续跑回填核价；新增「一键接入 AI」自动识别 9 款 MCP 客户端与豆包工作版 CLI 技能。",
-    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.40.0/LingxiStudio_0.40.0_win64.zip"
+    "version":  "0.40.1",
+    "extension_version":  "0.40.1",
+    "size":  41836703,
+    "sha256":  "9bdb4b97507cbd20bbc7a1641c7b00550f2bb4481be0dfec2776fa573e3856c9",
+    "signature":  "95415d71639b1861938eadda5fb9009f40594648845d336d3fa7a811b9e7ef3e4aa11f884114535138c1675d7299f722c5f33835608a921af269f71894cf370f",
+    "notes":  "启动或更新重连后自动后台静默补齐图片与视频双目录（不抢前台焦点），并自动静默体检：搬家或升级导致路径过期的 AI 客户端自动自愈，其余异常在「环境体检」按钮亮起小圆点提示。",
+    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.40.1/LingxiStudio_0.40.1_win64.zip"
 }
