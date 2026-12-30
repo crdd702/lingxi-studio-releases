@@ -4,16 +4,16 @@ Windows x64 便携版 · 作者：**Hakimi Neon × Codex Astra**
 
 AI 通过本机 stdio MCP 写入待审核草稿，生图与生视频在统一界面中人工核对实时报价后确认提交。本仓库仅提供便携版发行包与签名更新清单，不含源码或任何个人数据。
 
-## 最新版本：0.31.1
+## 最新版本：0.31.2
 
-- **直接下载（GitHub）**：[LingxiStudio_0.31.1_win64.zip](https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.31.1/LingxiStudio_0.31.1_win64.zip)（39.89 MB）
+- **直接下载（GitHub）**：[LingxiStudio_0.31.2_win64.zip](https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.31.2/LingxiStudio_0.31.2_win64.zip)（39.9 MB）
 - **发布列表**：[https://github.com/crdd702/lingxi-studio-releases/releases](https://github.com/crdd702/lingxi-studio-releases/releases)
-- **更新说明**：MCP 体检和修复已内置，无需安装 Python。修复提示词、配置和插件路径复制失败，新增常驻「重载插件」入口，体检结果随连接状态自动刷新。
-- **SHA-256**：`30e56a4ac000dd782d986d8ecceccfb849114b296df38d92309fb100608259f6`
+- **更新说明**：环境体检新增「一键修复并重新体检」，重载插件重连后自动后台静默补齐缺失的生图/生视频页目录；限制最小窗口尺寸（全 DPI 适配）、宽屏全宽铺满，外观设置新增背景图焦点定位与缩放。
+- **SHA-256**：`31b8bce0624524e80b35680cd4b779fcb1f0979f34cc6e38213a304850c0243e`
 
 ## 快速上手
 
-1. 将 `LingxiStudio_0.31.1_win64.zip` 完整解压到固定、可写的本地文件夹，保留原目录结构与文件名。
+1. 将 `LingxiStudio_0.31.2_win64.zip` 完整解压到固定、可写的本地文件夹，保留原目录结构与文件名。
 2. 双击运行 `灵犀生图.exe`。
 3. 在 Chrome 打开 `chrome://extensions`（或 Edge 打开 `edge://extensions`），开启「开发者模式」，点击「加载已解压的扩展程序」，选择程序旁的 `extension` 目录。
 4. 在安装目录运行 `powershell -NoProfile -ExecutionPolicy Bypass -File .\install-mcp.ps1` 配置本地 AI 客户端 MCP（或在命令行执行 `.\lingxi-ai.exe config` 查看配置），重载 AI 客户端后即可使用。
