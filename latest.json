@@ -1,11 +1,11 @@
 {
     "product":  "LingxiStudio",
     "channel":  "stable",
-    "version":  "0.41.0",
-    "extension_version":  "0.41.0",
-    "size":  41837786,
-    "sha256":  "6cecb0f9cf3e87f09a11a69909e5cfb94eef043b16850409c2ae099969d13973",
-    "signature":  "ee064b3880b9515820cbb3a4d85b496b37ebf754dbdf5cad11c81b055e5c0f322d85f42ce0628cf2c57e4e30e5a3a055e7426043f83d701238766de45fd84c10",
-    "notes":  "正式更名主程序为「灵犀创作.exe」（旧版 0.31.2+ 原地热更新将自动切换并清理旧程序）；豆包工作版及本地 CLI 推送成功后在「环境体检」中自动显示已连通，并拓宽豆包工作版安装目录识别。",
-    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.41.0/LingxiStudio_0.41.0_win64.zip"
+    "version":  "0.42.0",
+    "extension_version":  "0.42.0",
+    "size":  41845651,
+    "sha256":  "429b4c6d316acb73f3dfcc4b59d861aed9ef24b3812bb55bd23208800020248d",
+    "signature":  "e404db7f6613ad247daac13b9c53fd688ce3a34e489b1f2e884a1c2783b8d60eaedfe46adecafddc3ddd83e12369992e491f38b46e152a946effb3315c77451f",
+    "notes":  "新增 MCP 删除本地任务，审核窗口支持二次确认删除。环境体检通过后可复制六条推送测试提示词，AI 接入引导支持自填设计组和设置默认模型及参数。",
+    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.42.0/LingxiStudio_0.42.0_win64.zip"
 }
