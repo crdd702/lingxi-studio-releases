@@ -1,11 +1,11 @@
 {
     "product":  "LingxiStudio",
     "channel":  "stable",
-    "version":  "0.31.0",
-    "extension_version":  "0.31.0",
-    "size":  41775884,
-    "sha256":  "92a3d5f95a406a9d1d0d6c9f1a045aa3b385b59e5fba1eb4e33da784d991d343",
-    "signature":  "e85df36a0c0887828a5f774f1ddbc9d838014853f04856736c2b1a98ebc3c0be0a35634a5f1a7f49d8c017760481b1e20b2db7bfa81b5534410fbf4f9a93c49c",
-    "notes":  "将软件更新整合进顶栏「设置」面板，新增「启动时自动检查更新」开关（可随时关闭或重新开启），保留版本号快捷入口与新版本亮点提醒。",
-    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.31.0/LingxiStudio_0.31.0_win64.zip"
+    "version":  "0.31.1",
+    "extension_version":  "0.31.1",
+    "size":  41830323,
+    "sha256":  "30e56a4ac000dd782d986d8ecceccfb849114b296df38d92309fb100608259f6",
+    "signature":  "809754b7e4f36c1434a02f28249e0c5ca7c3b00c7d6aa1bcb026c2a466de1fb6c8ced44df3015b81790ddd8cb85e385bf1d5f30da7ca33b66de136fac55ca580",
+    "notes":  "MCP 体检和修复已内置，无需安装 Python。修复提示词、配置和插件路径复制失败，新增常驻「重载插件」入口，体检结果随连接状态自动刷新。",
+    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.31.1/LingxiStudio_0.31.1_win64.zip"
 }
