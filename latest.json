@@ -1,11 +1,11 @@
 {
     "product":  "LingxiStudio",
     "channel":  "stable",
-    "version":  "0.23.0",
-    "extension_version":  "0.23.0",
-    "size":  41775218,
-    "sha256":  "3811fba97696e20b82735ae3bfa1d1cbb07d643bb3117ea5c72dfd78a15ad6f2",
-    "signature":  "d12ffc648883ce8056b628436a9d48ce8c57af90525717f8d72555c0296f233eb596aa0381147cec02258fdf84c8b79efa1cdf18d870d32232d6025206ac1e66",
+    "version":  "0.30.0",
+    "extension_version":  "0.30.0",
+    "size":  41775048,
+    "sha256":  "61e44643e5115035f42178c0d4057288776c259d27cde16d183cff806f09ab8b",
+    "signature":  "7c1f7a10ac5f84276d6019ca0b888c803646ed000e834538c7718bc7c30f9435459c4e641a9250d6cf82c4f9500eb8b8b631a8a9d56e7aa06a3469a88d596275",
     "notes":  "新增可跳过的新手引导、可随时唤出的 AI 一键接入提示词、五项环境体检、历史记录复用、参考图放大预览和只读工具 list_drafts。插件支持一键更新和空闲自动同步。从旧版升级请手动刷新一次插件和创作页，并重新连接 MCP。",
-    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.23.0/LingxiStudio_0.23.0_win64.zip"
+    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.30.0/LingxiStudio_0.30.0_win64.zip"
 }
