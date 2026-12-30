@@ -1,11 +1,11 @@
 {
     "product":  "LingxiStudio",
     "channel":  "stable",
-    "version":  "0.31.2",
-    "extension_version":  "0.31.2",
-    "size":  41834229,
-    "sha256":  "31b8bce0624524e80b35680cd4b779fcb1f0979f34cc6e38213a304850c0243e",
-    "signature":  "3926f783805aeb5f70271bf8bea355e5fe004972d0e17081291a10af1e9268fc765acc29684289eb6b4a628512d331c9e826bbdf678cf013d8b9659d838f39e4",
-    "notes":  "环境体检新增「一键修复并重新体检」，重载插件重连后自动后台静默补齐缺失的生图/生视频页目录；限制最小窗口尺寸（全 DPI 适配）、宽屏全宽铺满，外观设置新增背景图焦点定位与缩放。",
-    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.31.2/LingxiStudio_0.31.2_win64.zip"
+    "version":  "0.40.0",
+    "extension_version":  "0.40.0",
+    "size":  41834459,
+    "sha256":  "a4d0dde614276e20da927e4b1e1a210f9a4427dbc5e3656ef9cff258dff5e21d",
+    "signature":  "27d9ea943c735f028dd9578bfbde2a9b77afc6fd3fd2d6d586969501f9a2711874d82501927830204ad813e5173ec21276e62ae0d8cd7ad18fc2e34a736a3915",
+    "notes":  "全面适配新版统一「AI 创作中心（AiCreate）」：图片创作常驻画布与视频创作全打通，单标签页自动无弹窗跨类型切换并续跑回填核价；新增「一键接入 AI」自动识别 9 款 MCP 客户端与豆包工作版 CLI 技能。",
+    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.40.0/LingxiStudio_0.40.0_win64.zip"
 }
