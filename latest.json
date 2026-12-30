@@ -1,11 +1,11 @@
 {
     "product":  "LingxiStudio",
     "channel":  "stable",
-    "version":  "0.40.1",
-    "extension_version":  "0.40.1",
-    "size":  41836703,
-    "sha256":  "9bdb4b97507cbd20bbc7a1641c7b00550f2bb4481be0dfec2776fa573e3856c9",
-    "signature":  "95415d71639b1861938eadda5fb9009f40594648845d336d3fa7a811b9e7ef3e4aa11f884114535138c1675d7299f722c5f33835608a921af269f71894cf370f",
-    "notes":  "启动或更新重连后自动后台静默补齐图片与视频双目录（不抢前台焦点），并自动静默体检：搬家或升级导致路径过期的 AI 客户端自动自愈，其余异常在「环境体检」按钮亮起小圆点提示。",
-    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.40.1/LingxiStudio_0.40.1_win64.zip"
+    "version":  "0.40.2",
+    "extension_version":  "0.40.2",
+    "size":  41836091,
+    "sha256":  "7ea5f3d59874004b23964e53c950ab0744151a60476a599912eb03a8a550fae9",
+    "signature":  "eb1766627432aa354312fa144517d86ea1fb5906cfc9acf2fa847192c9286cd65aa25297607ccf4b858595e05962bbf1d4e10d3280a796496346578a0fcdc243",
+    "notes":  "移除单页反复切换选项卡与相关设置，跨类型审核时统一自动新开独立 AI 创作页并等待加载后回填；修复网页手动切换折扣资源组后报价刷新期间误中断监听及勾选「按当前网页状态提交」失效的问题。",
+    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.40.2/LingxiStudio_0.40.2_win64.zip"
 }
