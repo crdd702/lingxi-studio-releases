@@ -1,11 +1,11 @@
 {
     "product":  "LingxiStudio",
     "channel":  "stable",
-    "version":  "0.40.2",
-    "extension_version":  "0.40.2",
-    "size":  41836091,
-    "sha256":  "7ea5f3d59874004b23964e53c950ab0744151a60476a599912eb03a8a550fae9",
-    "signature":  "eb1766627432aa354312fa144517d86ea1fb5906cfc9acf2fa847192c9286cd65aa25297607ccf4b858595e05962bbf1d4e10d3280a796496346578a0fcdc243",
-    "notes":  "移除单页反复切换选项卡与相关设置，跨类型审核时统一自动新开独立 AI 创作页并等待加载后回填；修复网页手动切换折扣资源组后报价刷新期间误中断监听及勾选「按当前网页状态提交」失效的问题。",
-    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.40.2/LingxiStudio_0.40.2_win64.zip"
+    "version":  "0.41.0",
+    "extension_version":  "0.41.0",
+    "size":  41837786,
+    "sha256":  "6cecb0f9cf3e87f09a11a69909e5cfb94eef043b16850409c2ae099969d13973",
+    "signature":  "ee064b3880b9515820cbb3a4d85b496b37ebf754dbdf5cad11c81b055e5c0f322d85f42ce0628cf2c57e4e30e5a3a055e7426043f83d701238766de45fd84c10",
+    "notes":  "正式更名主程序为「灵犀创作.exe」（旧版 0.31.2+ 原地热更新将自动切换并清理旧程序）；豆包工作版及本地 CLI 推送成功后在「环境体检」中自动显示已连通，并拓宽豆包工作版安装目录识别。",
+    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.41.0/LingxiStudio_0.41.0_win64.zip"
 }
