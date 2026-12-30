@@ -1,11 +1,11 @@
 {
     "product":  "LingxiStudio",
     "channel":  "stable",
-    "version":  "0.31.1",
-    "extension_version":  "0.31.1",
-    "size":  41830323,
-    "sha256":  "30e56a4ac000dd782d986d8ecceccfb849114b296df38d92309fb100608259f6",
-    "signature":  "809754b7e4f36c1434a02f28249e0c5ca7c3b00c7d6aa1bcb026c2a466de1fb6c8ced44df3015b81790ddd8cb85e385bf1d5f30da7ca33b66de136fac55ca580",
-    "notes":  "MCP 体检和修复已内置，无需安装 Python。修复提示词、配置和插件路径复制失败，新增常驻「重载插件」入口，体检结果随连接状态自动刷新。",
-    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.31.1/LingxiStudio_0.31.1_win64.zip"
+    "version":  "0.31.2",
+    "extension_version":  "0.31.2",
+    "size":  41834229,
+    "sha256":  "31b8bce0624524e80b35680cd4b779fcb1f0979f34cc6e38213a304850c0243e",
+    "signature":  "3926f783805aeb5f70271bf8bea355e5fe004972d0e17081291a10af1e9268fc765acc29684289eb6b4a628512d331c9e826bbdf678cf013d8b9659d838f39e4",
+    "notes":  "环境体检新增「一键修复并重新体检」，重载插件重连后自动后台静默补齐缺失的生图/生视频页目录；限制最小窗口尺寸（全 DPI 适配）、宽屏全宽铺满，外观设置新增背景图焦点定位与缩放。",
+    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.31.2/LingxiStudio_0.31.2_win64.zip"
 }
