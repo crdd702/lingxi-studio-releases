@@ -1,11 +1,11 @@
 {
     "product":  "LingxiStudio",
     "channel":  "stable",
-    "version":  "0.22.0",
-    "extension_version":  "0.22.0",
-    "size":  41712258,
-    "sha256":  "6d12d69e8f68b443dab97be8e701f92897b84c83c7439fb3b993f609772a2f82",
-    "signature":  "7fcc43eebcd23dda2de2476234a44d5a58a8f318ec0f1cdfef4845b740252c023fbc77540871070dcd2cd1319738a081a20dc5ed085b3624d35cbbc81b9765f9",
-    "notes":  "焕新晨光浅色主题，提升自定义背景下的文字可读性。操作反馈更轻盈，支持系统减少动效设置。修复更新缓存被清理后无法下载的问题。",
-    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.22.0/LingxiStudio_0.22.0_win64.zip"
+    "version":  "0.23.0",
+    "extension_version":  "0.23.0",
+    "size":  41775218,
+    "sha256":  "3811fba97696e20b82735ae3bfa1d1cbb07d643bb3117ea5c72dfd78a15ad6f2",
+    "signature":  "d12ffc648883ce8056b628436a9d48ce8c57af90525717f8d72555c0296f233eb596aa0381147cec02258fdf84c8b79efa1cdf18d870d32232d6025206ac1e66",
+    "notes":  "新增可跳过的新手引导、可随时唤出的 AI 一键接入提示词、五项环境体检、历史记录复用、参考图放大预览和只读工具 list_drafts。插件支持一键更新和空闲自动同步。从旧版升级请手动刷新一次插件和创作页，并重新连接 MCP。",
+    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.23.0/LingxiStudio_0.23.0_win64.zip"
 }
