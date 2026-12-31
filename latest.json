@@ -1,11 +1,11 @@
 {
     "product":  "LingxiStudio",
     "channel":  "stable",
-    "version":  "0.43.0",
-    "extension_version":  "0.43.0",
-    "size":  41848773,
-    "sha256":  "237424aea899e28a829a3f09f220b24faa6e2c61cb479ea29f1b23625b8daf3f",
-    "signature":  "f1b5757612e550a50a90fb2643114623362cb9803c721fabff8e0f8045980d44cef65063a94bcc7db3148b9c08cf5542708d66e634018321c75404994d36b262",
-    "notes":  "新增「一键确认提交生成」（默认锁定，可在设置中二次确认解锁并随时重新锁定；仅三灯全绿自动提交，遇差异或异常立即暂停）。",
-    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.43.0/LingxiStudio_0.43.0_win64.zip"
+    "version":  "0.43.1",
+    "extension_version":  "0.43.1",
+    "size":  41857357,
+    "sha256":  "3f80626c1320487b6ce05e2b3397eb3cb6981ccde1d7f6d78e5e130ac9ea415f",
+    "signature":  "28ce7a0dc32ed095f6ce366f06ae7df9bafeb86f3bbb2f5184477c6ae86bb2435ef21881999b2ff51d3496d94de989ae40b2b25ffbe4d1aa9d25f261ab589ba5",
+    "notes":  "修复生图提交后下一条回填误报「请选择有效且唯一的组别」与页面未就绪抢跑问题（改为实时轮询就绪 + 600ms 保守防抖 + 组别自动保留兜底）；新增 MCP clear_drafts 批量清空与 submit_drafts 一键提交接口（默认锁定，需设置中解锁）。",
+    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.43.1/LingxiStudio_0.43.1_win64.zip"
 }
