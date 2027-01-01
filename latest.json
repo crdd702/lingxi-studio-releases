@@ -1,11 +1,11 @@
 {
     "product":  "LingxiStudio",
     "channel":  "stable",
-    "version":  "0.43.1",
-    "extension_version":  "0.43.1",
-    "size":  41857357,
-    "sha256":  "3f80626c1320487b6ce05e2b3397eb3cb6981ccde1d7f6d78e5e130ac9ea415f",
-    "signature":  "28ce7a0dc32ed095f6ce366f06ae7df9bafeb86f3bbb2f5184477c6ae86bb2435ef21881999b2ff51d3496d94de989ae40b2b25ffbe4d1aa9d25f261ab589ba5",
-    "notes":  "修复生图提交后下一条回填误报「请选择有效且唯一的组别」与页面未就绪抢跑问题（改为实时轮询就绪 + 600ms 保守防抖 + 组别自动保留兜底）；新增 MCP clear_drafts 批量清空与 submit_drafts 一键提交接口（默认锁定，需设置中解锁）。",
-    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.43.1/LingxiStudio_0.43.1_win64.zip"
+    "version":  "0.44.0",
+    "extension_version":  "0.44.0",
+    "size":  41868207,
+    "sha256":  "5bb22e4cb83c03ffe97b9ce4db9b79210084d23a89e5641249eb299cee35cb1e",
+    "signature":  "fd02c6096c83ad29b4eee9dfffae258d9bd17c63d7523476226ab085df7355a7779b9bb3ece1103e893ab059aecdc71a37caccd68d0536110ab7c5cec76cd674",
+    "notes":  "新增按筛选勾选、重复草稿提醒和批次报价上限。修复指定任务可能超范围提交、首次回填组别失效等问题。MCP 支持 max_total，超限或核对异常时暂停。",
+    "url":  "https://github.com/crdd702/lingxi-studio-releases/releases/download/v0.44.0/LingxiStudio_0.44.0_win64.zip"
 }
